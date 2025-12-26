@@ -1,0 +1,287 @@
+[
+  {
+    "entity_type": "unknown",
+    "company_name": "",
+    "website": "  url",
+    "description": "Unexpected error: Bad Request: Failed to scrape. URL must have a valid top-level domain or be a valid path - [{'code': 'custom', 'path': ['url'], 'message': 'URL must have a valid top-level domain or be a valid path'}]",
+    "industry": "",
+    "sub_industry": "",
+    "company_type": "",
+    "ownership_type": "",
+    "hq_region": "",
+    "founded_year": "",
+    "number_of_locations": "",
+    "services": [],
+    "key_topics": [],
+    "confidence": 0.0
+  },
+  {
+    "entity_type": "company",
+    "company_name": "Example Domain",
+    "website": "  https://example.com",
+    "description": "This domain is for use in documentation examples without needing permission. Avoid use in operations. [Learn more](https://iana.org/domains/example)",
+    "page_type": "company_homepage",
+    "summary": "This domain is for use in documentation examples without needing permission. Avoid use in operations. [Learn more](https://iana.org/domains/example)",
+    "main_text": "This domain is for use in documentation examples without needing permission. Avoid use in operations.\n[Learn more](https://iana.org/domains/example)",
+    "headings": [
+      {
+        "level": 1,
+        "text": "Example Domain"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Example Domain",
+        "content": "This domain is for use in documentation examples without needing permission. Avoid use in operations.\n[Learn more](https://iana.org/domains/example)"
+      }
+    ],
+    "key_points": [
+      "Example Domain"
+    ],
+    "topics": [
+      "Example Domain"
+    ],
+    "services": [],
+    "industry": "",
+    "sub_industry": "",
+    "company_type": "",
+    "ownership_type": "",
+    "hq_region": "",
+    "founded_year": "",
+    "number_of_locations": "",
+    "confidence": 0.9
+  },
+  {
+    "entity_type": "company",
+    "company_name": "Up to $600 off select Surface Pro, 13-inch",
+    "website": "  https://www.microsoft.com",
+    "description": "Trace Id is missing ![](https://www.microsoft.com/en-us/) 01 : 17 : 16 : 36 DaysHoursMinutesSeconds [Skip Items](https://www.microsoft.com/en-us/#end-of-carousel) Showing 1 of 2 items [Back to Next and Previous controls](https://www.microsoft.com/en-us/#)End of items ![A 13 inch Surface Pro in the color platinum. ](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Mobile-Surface-Pro-Copilot-PC-13-Platinum-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3000&hei=1682&qlt=95&fit=constrain) Big savings. Bigger potential. Do more with the most powerful 2-in-1 out there. [Shop now](https://www.microsoft.com/en-us/store/configure/surface-pro-13-inch/8n9t09p96cmj?icid=mscom_marcom_H1a_SurfacePro13Offer_CyberWeek26&OCID=cmmnh9p0zyv) ![Various apps that are part of a Microsoft 365 subscription, such as: Copilot, Word, Excel, PowerPoint, Outlook, OneNote, OneDrive, Defender, Teams, Designer and Clipchamp.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Mobile-M365-Premium-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3000&hei=1682&qlt=95&fit=constrain) Microsoft exclusive For a limited time, save on cutting-edge AI, powerful apps, spacious cloud storage, and advanced security—all in one plan. [Get offer](https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-premium/cfq7ttc11z3q?icid=mscom_marcom_H2a_M365PremiumOffer_HOLFY26&OCID=cmmnh9p0zyv) Play/Pause Ask me a question Which PC is right for me? Sign in to my account How can my business use Azure? Shop for accessories ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Accessories?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) Shop for your business ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Building?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) Find your next PC ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Laptop?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) Choose your Microsoft 365 ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Apps?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) ![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-13-inch-1Ed-Render-Ocean-Front-Left?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain) Speed, style, and built-in intelligence—it’s a gift for all seasons. Plus, get up to $600 cash back with a qualified trade-in. [Shop now](https://www.microsoft.com/en-us/store/configure/surface-laptop-13-8-inch/8mzbmmcjzqjk?icid=mscom_marcom_CPH1a_SurfaceLaptop138Offer_CyberWeek26&OCID=cmmnh9p0zyv) ![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-AI-7Ed-Platinum-MC006?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain) Power creativity beyond the season with built-in AI and an expansive 15-inch display. Plus, get up to $600 cash back with a...",
+    "page_type": "company_homepage",
+    "summary": "Trace Id is missing ![](https://www.microsoft.com/en-us/) 01 : 17 : 16 : 36 DaysHoursMinutesSeconds [Skip Items](https://www.microsoft.com/en-us/#end-of-carousel) Showing 1 of 2 items [Back to Next and Previous controls](https://www.microsoft.com/en-us/#)End of items ![A 13 inch Surface Pro in the color platinum. ](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Mobile-Surface-Pro-Copilot-PC-13-Platinum-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3000&hei=1682&qlt=95&fit=constrain) Big savings. Bigger potential. Do more with the most powerful 2-in-1 out there. [Shop now](https://www.microsoft.com/en-us/store/configure/surface-pro-13-inch/8n9t09p96cmj?icid=mscom_marcom_H1a_SurfacePro13Offer_CyberWeek26&OCID=cmmnh9p0zyv) ![Various apps that are part of a Microsoft 365 subscription, such as: Copilot, Word, Excel, PowerPoint, Outlook, OneNote, OneDrive, Defender, Teams, Designer and Clipchamp.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Mobile-M365-Premium-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3000&hei=1682&qlt=95&fit=constrain) Microsoft exclusive For a limited time, save on cutting-edge AI, powerful apps, spacious cloud storage, and advanced security—all in one plan. [Get offer](https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-premium/cfq7ttc11z3q?icid=mscom_marcom_H2a_M365PremiumOffer_HOLFY26&OCID=cmmnh9p0zyv) Play/Pause Ask me a question Which PC is right for me? Sign in to my account How can my business use Azure? Shop for accessories ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Accessories?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) Shop for your business ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Building?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) Find your next PC ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Laptop?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) Choose your Microsoft 365 ![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Apps?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85) ![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-13-inch-1Ed-Render-Ocean-Front-Left?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain) Speed, style, and built-in intelligence—it’s a gift for all seasons. Plus, get up to $600 cash back with a qualified trade-in. [Shop now](https://www.microsoft.com/en-us/store/configure/surface-laptop-13-8-inch/8mzbmmcjzqjk?icid=mscom_marcom_CPH1a_SurfaceLaptop138Offer_CyberWeek26&OCID=cmmnh9p0zyv) ![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-AI-7Ed-Platinum-MC006?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain) Power creativity beyond the season with built-in AI and an expansive 15-inch display. Plus, get up to $600 cash back with a...",
+    "main_text": "Trace Id is missing\n![](https://www.microsoft.com/en-us/)\n01\n:\n17\n:\n16\n:\n36\nDaysHoursMinutesSeconds\n[Skip Items](https://www.microsoft.com/en-us/#end-of-carousel)\nShowing 1 of 2 items\n[Back to Next and Previous controls](https://www.microsoft.com/en-us/#)End of items\n![A 13 inch Surface Pro in the color platinum. ](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Mobile-Surface-Pro-Copilot-PC-13-Platinum-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3000&hei=1682&qlt=95&fit=constrain)\nBig savings. Bigger potential. Do more with the most powerful 2-in-1 out there.\n[Shop now](https://www.microsoft.com/en-us/store/configure/surface-pro-13-inch/8n9t09p96cmj?icid=mscom_marcom_H1a_SurfacePro13Offer_CyberWeek26&OCID=cmmnh9p0zyv)\n![Various apps that are part of a Microsoft 365 subscription, such as: Copilot, Word, Excel, PowerPoint, Outlook, OneNote, OneDrive, Defender, Teams, Designer and Clipchamp.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Mobile-M365-Premium-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3000&hei=1682&qlt=95&fit=constrain)\nMicrosoft exclusive\nFor a limited time, save on cutting-edge AI, powerful apps, spacious cloud storage, and advanced security—all in one plan.\n[Get offer](https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-premium/cfq7ttc11z3q?icid=mscom_marcom_H2a_M365PremiumOffer_HOLFY26&OCID=cmmnh9p0zyv)\nPlay/Pause\nAsk me a question\nWhich PC is right for me?\nSign in to my account\nHow can my business use Azure?\nShop for accessories\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Accessories?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nShop for your business\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Building?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nFind your next PC\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Laptop?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nChoose your Microsoft 365\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Apps?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\n![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-13-inch-1Ed-Render-Ocean-Front-Left?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nSpeed, style, and built-in intelligence—it’s a gift for all seasons. Plus, get up to $600 cash back with a qualified trade-in.\n[Shop now](https://www.microsoft.com/en-us/store/configure/surface-laptop-13-8-inch/8mzbmmcjzqjk?icid=mscom_marcom_CPH1a_SurfaceLaptop138Offer_CyberWeek26&OCID=cmmnh9p0zyv)\n![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-AI-7Ed-Platinum-MC006?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nPower creativity beyond the season with built-in AI and an expansive 15-inch display. Plus, get up to $600 cash back with a qualified trade-in.\n[Shop now](https://www.microsoft.com/en-us/store/configure/surface-laptop-15-inch/8mzbmmcjzqc4?icid=mscom_marcom_CPH2a_SurfaceLaptop15Offer_HOLFY26&OCID=cmmnh9p0zyv)\nCountdown Sale\n![A front angle view of Xbox Wireless Controllers in various colors.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Xbox-Wireless-Controller-Family-6-color?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nDon’t miss your moment—save now on controllers built for unparalleled comfort and control. Offer ends 12/21.\n[Shop now](https://www.microsoft.com/en-us/store/collections/XboxControllers?icid=mscom_marcom_CPH3a_XboxControllers_Countdown26&OCID=cmmnh9p0zyv)\n![A Windows 11 laptop showcasing Copilot UI functionality.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Windows-11-Talk-Copilot?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nWe typed, we clicked, now we're talking.\n[Meet Windows 11](https://www.microsoft.com/en-us/windows/windows-11?icid=mscom_marcom_CPH4a_WindowsHoliday&form=MA149N)\n![A black Xbox Series X console and a green and black Xbox Series X 2 TB Galaxy edition console.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-Xbox-Series-X-Bundle-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3840&hei=2160&qlt=95&fit=constrain)\nGet a 3-year Microsoft Complete protection plan bundled for $1 with your purchase of select Xbox Series X consoles.\n[Shop now](https://www.microsoft.com/en-us/store/b/xboxconsoles?icid=mscom_marcom_MPH1a_XboxSeriesXOffer_BF26&OCID=cmmnh9p0zyv)\n![A Surface Laptop for Business with optional 5G.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-5G-Platinum-Commercial?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\n13.8 and 15-inch devices feature Windows 11 Pro, uncompromising power, all-day battery life, and Intel® Core™ Ultra processors (Series 2).\n[Shop now](https://www.microsoft.com/en-us/d/surface-laptop-for-business-copilot-pc-intel/93dzmw6q4w2b?icid=mscom_marcom_CPW1a_SurfaceLaptopBusinessOffer)\n![A copilot interface says, \"Hi, how can I help you?\"](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-365-Copilot-COMMR-0625?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nSave time and focus on the things that matter most with AI in Microsoft 365 for business.\n[Learn more](https://www.microsoft.com/en-us/microsoft-365-copilot?icid=mscom_marcom_CPW2a_M365forBusiness_Copilot)\n![A laptop running Windows 11.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Windows-11-Business?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nDesigned for hybrid work. Powerful for employees. Consistent for IT. Secure for all.\n[Learn more](https://www.microsoft.com/en-us/windows/business?icid=mscom_marcom_CPW3a_Windows11forBusiness)\n![Visual Studio Icon.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Visual-Studio-Icon?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nGet the most comprehensive IDE for .NET and C++ developers on Windows for building web, cloud, desktop, mobile apps, services, and games.\n[Download Visual Studio 2022](https://visualstudio.microsoft.com/downloads/?icid=mscom_marcom_CPW4a_VisualStudio22)\n![A geometric design with floating icons that represent ways AI is used.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-AI-Trends-in-2026?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nThese seven trends to watch in the coming year show what’s possible when people join forces with AI.\n[Read the story](https://news.microsoft.com/source/features/ai/whats-next-in-ai-7-trends-to-watch-in-2026/?icid=mscom_marcom_CPAI1a_AI7Trends2026)\n![A humpback whale.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-AI-Ghost-Net-Zero-Whale?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nFinding lost fishing nets has long been a game of luck—but with Microsoft AI, divers are locating ghost nets with remarkable accuracy.\n[Read the story](https://unlocked.microsoft.com/ghostnetzeroai?icid=mscom_marcom_CPAI2a_GhostNetZero)\n![Illustration of diverse medical professionals representing AI’s impact on modern healthcare.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-AI-Rewriting-Modern-Medicine?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)\nAI is quietly transforming how we practice medicine, from diagnosing rare conditions to improving the patient experience.\n[Learn more](https://news.microsoft.com/signal/articles/ai-rewriting-rules-of-modern-medicine/?icid=mscom_marcom_CPAI3a_AIModernMedicine)\n[Skip Items](https://www.microsoft.com/en-us/#end-of-carousel)\nShowing 1 of 2 items\n[Back to Next and Previous controls](https://www.microsoft.com/en-us/#)End of items\n![Two Minecraft characters run through a village at night](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-AI-Hour-Of-AI-The-First-Night1?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nHour of AI: The First Night introduces learners of all ages to coding with a fun, immersive tutorial.\n[Learn more](https://education.minecraft.net/en-us/resources/hour-of-ai-the-first-night?icid=mscom_marcom_SAM1a_MinecraftHourofAI)\n![A Pacific marten peeks out from a tree in the woodland zoo park, set to benefit from AI-driven conservation efforts.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-AI-Woodland-Park-Zoo-Marten?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nPacific martens love climbing trees. They could soon get a boost from the Microsoft AI for Good Lab to help transform their conservation.\n[Read the story](https://news.microsoft.com/source/features/ai/could-ai-help-save-one-of-the-pacific-northwests-most-vulnerable-animals/?icid=mscom_marcom_SAM2a_AIWoodlandParkZoo)Play/Pause\n[![Facebook](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-facebook-logo?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)](https://www.facebook.com/Microsoft)\n[![X](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-X-black?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)](https://x.com/microsoft)\n[![Linkedin](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/linkedin-2?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)](https://www.linkedin.com/company/microsoft)\nBack to Top\nNeed help?\nLet's chat\n![Need Help? Lets Chat](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/New-Avatar-Model-2025-61x12px)\n![Need Help? Lets Chat](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/New-Avatar-Model-2025-61x12px)\nStore Assistant is available 24x7.\nChat nowNo thanks",
+    "headings": [
+      {
+        "level": 1,
+        "text": "Up to $600 off select Surface Pro, 13-inch"
+      },
+      {
+        "level": 2,
+        "text": "Start Microsoft 365 Premium today for 50% off"
+      },
+      {
+        "level": 2,
+        "text": "Hi there. How can we help?"
+      },
+      {
+        "level": 2,
+        "text": "Save up to $600 on Surface Laptop, 13.8-inch"
+      },
+      {
+        "level": 2,
+        "text": "Save up to $600 on Surface Laptop, 15-inch"
+      },
+      {
+        "level": 2,
+        "text": "$10 off select Xbox controllers"
+      },
+      {
+        "level": 2,
+        "text": "Meet the computer you can talk to"
+      },
+      {
+        "level": 2,
+        "text": "Purchase select Xbox Series X, get a protection plan"
+      },
+      {
+        "level": 2,
+        "text": "For business"
+      },
+      {
+        "level": 3,
+        "text": "Up to $135 off select Surface Laptop for Business"
+      },
+      {
+        "level": 3,
+        "text": "Microsoft 365 Copilot"
+      },
+      {
+        "level": 3,
+        "text": "Windows 11 for business"
+      },
+      {
+        "level": 3,
+        "text": "Visual Studio 2022"
+      },
+      {
+        "level": 2,
+        "text": "Get to know AI and Copilot"
+      },
+      {
+        "level": 3,
+        "text": "What to expect from AI in 2026"
+      },
+      {
+        "level": 3,
+        "text": "Diving smarter to save marine life"
+      },
+      {
+        "level": 3,
+        "text": "Rewriting the rules of modern medicine"
+      },
+      {
+        "level": 2,
+        "text": "Unlock AI learning with Hour of AI"
+      },
+      {
+        "level": 2,
+        "text": "Climbing into data"
+      },
+      {
+        "level": 2,
+        "text": "Follow Microsoft"
+      },
+      {
+        "level": 3,
+        "text": "Can we help you?"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Up to $600 off select Surface Pro, 13-inch",
+        "content": "Big savings. Bigger potential. Do more with the most powerful 2-in-1 out there.\n[Shop now](https://www.microsoft.com/en-us/store/configure/surface-pro-13-inch/8n9t09p96cmj?icid=mscom_marcom_H1a_SurfacePro13Offer_CyberWeek26&OCID=cmmnh9p0zyv)\n![Various apps that are part of a Microsoft 365 subscription, such as: Copilot, Word, Excel, PowerPoint, Outlook, OneNote, OneDrive, Defender, Teams, Designer and Clipchamp.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Mobile-M365-Premium-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3000&hei=1682&qlt=95&fit=constrain)\nMicrosoft exclusive"
+      },
+      {
+        "heading": "Start Microsoft 365 Premium today for 50% off",
+        "content": "For a limited time, save on cutting-edge AI, powerful apps, spacious cloud storage, and advanced security—all in one plan.\n[Get offer](https://www.microsoft.com/en-us/microsoft-365/p/microsoft-365-premium/cfq7ttc11z3q?icid=mscom_marcom_H2a_M365PremiumOffer_HOLFY26&OCID=cmmnh9p0zyv)\nPlay/Pause"
+      },
+      {
+        "heading": "Hi there. How can we help?",
+        "content": "Ask me a question\nWhich PC is right for me?\nSign in to my account\nHow can my business use Azure?\nShop for accessories\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Accessories?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nShop for your business\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Building?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nFind your next PC\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-Store-Laptop?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\nChoose your Microsoft 365\n![](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Quick-Links-MSCOM-Apps?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)\n![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-13-inch-1Ed-Render-Ocean-Front-Left?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Save up to $600 on Surface Laptop, 13.8-inch",
+        "content": "Speed, style, and built-in intelligence—it’s a gift for all seasons. Plus, get up to $600 cash back with a qualified trade-in.\n[Shop now](https://www.microsoft.com/en-us/store/configure/surface-laptop-13-8-inch/8mzbmmcjzqjk?icid=mscom_marcom_CPH1a_SurfaceLaptop138Offer_CyberWeek26&OCID=cmmnh9p0zyv)\n![A Surface laptop in the color platinum.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-AI-7Ed-Platinum-MC006?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Save up to $600 on Surface Laptop, 15-inch",
+        "content": "Power creativity beyond the season with built-in AI and an expansive 15-inch display. Plus, get up to $600 cash back with a qualified trade-in.\n[Shop now](https://www.microsoft.com/en-us/store/configure/surface-laptop-15-inch/8mzbmmcjzqc4?icid=mscom_marcom_CPH2a_SurfaceLaptop15Offer_HOLFY26&OCID=cmmnh9p0zyv)\nCountdown Sale\n![A front angle view of Xbox Wireless Controllers in various colors.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Xbox-Wireless-Controller-Family-6-color?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "$10 off select Xbox controllers",
+        "content": "Don’t miss your moment—save now on controllers built for unparalleled comfort and control. Offer ends 12/21.\n[Shop now](https://www.microsoft.com/en-us/store/collections/XboxControllers?icid=mscom_marcom_CPH3a_XboxControllers_Countdown26&OCID=cmmnh9p0zyv)\n![A Windows 11 laptop showcasing Copilot UI functionality.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Windows-11-Talk-Copilot?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Meet the computer you can talk to",
+        "content": "We typed, we clicked, now we're talking.\n[Meet Windows 11](https://www.microsoft.com/en-us/windows/windows-11?icid=mscom_marcom_CPH4a_WindowsHoliday&form=MA149N)\n![A black Xbox Series X console and a green and black Xbox Series X 2 TB Galaxy edition console.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-Xbox-Series-X-Bundle-FY26HOL?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=3840&hei=2160&qlt=95&fit=constrain)"
+      },
+      {
+        "heading": "Purchase select Xbox Series X, get a protection plan",
+        "content": "Get a 3-year Microsoft Complete protection plan bundled for $1 with your purchase of select Xbox Series X consoles.\n[Shop now](https://www.microsoft.com/en-us/store/b/xboxconsoles?icid=mscom_marcom_MPH1a_XboxSeriesXOffer_BF26&OCID=cmmnh9p0zyv)"
+      },
+      {
+        "heading": "For business",
+        "content": "![A Surface Laptop for Business with optional 5G.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Surface-Laptop-5G-Platinum-Commercial?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Up to $135 off select Surface Laptop for Business",
+        "content": "13.8 and 15-inch devices feature Windows 11 Pro, uncompromising power, all-day battery life, and Intel® Core™ Ultra processors (Series 2).\n[Shop now](https://www.microsoft.com/en-us/d/surface-laptop-for-business-copilot-pc-intel/93dzmw6q4w2b?icid=mscom_marcom_CPW1a_SurfaceLaptopBusinessOffer)\n![A copilot interface says, \"Hi, how can I help you?\"](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Microsoft-365-Copilot-COMMR-0625?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Microsoft 365 Copilot",
+        "content": "Save time and focus on the things that matter most with AI in Microsoft 365 for business.\n[Learn more](https://www.microsoft.com/en-us/microsoft-365-copilot?icid=mscom_marcom_CPW2a_M365forBusiness_Copilot)\n![A laptop running Windows 11.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Windows-11-Business?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Windows 11 for business",
+        "content": "Designed for hybrid work. Powerful for employees. Consistent for IT. Secure for all.\n[Learn more](https://www.microsoft.com/en-us/windows/business?icid=mscom_marcom_CPW3a_Windows11forBusiness)\n![Visual Studio Icon.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-Visual-Studio-Icon?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)"
+      },
+      {
+        "heading": "Visual Studio 2022",
+        "content": "Get the most comprehensive IDE for .NET and C++ developers on Windows for building web, cloud, desktop, mobile apps, services, and games.\n[Download Visual Studio 2022](https://visualstudio.microsoft.com/downloads/?icid=mscom_marcom_CPW4a_VisualStudio22)"
+      },
+      {
+        "heading": "Get to know AI and Copilot",
+        "content": "![A geometric design with floating icons that represent ways AI is used.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-AI-Trends-in-2026?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "What to expect from AI in 2026",
+        "content": "These seven trends to watch in the coming year show what’s possible when people join forces with AI.\n[Read the story](https://news.microsoft.com/source/features/ai/whats-next-in-ai-7-trends-to-watch-in-2026/?icid=mscom_marcom_CPAI1a_AI7Trends2026)\n![A humpback whale.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-AI-Ghost-Net-Zero-Whale?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Diving smarter to save marine life",
+        "content": "Finding lost fishing nets has long been a game of luck—but with Microsoft AI, divers are locating ghost nets with remarkable accuracy.\n[Read the story](https://unlocked.microsoft.com/ghostnetzeroai?icid=mscom_marcom_CPAI2a_GhostNetZero)\n![Illustration of diverse medical professionals representing AI’s impact on modern healthcare.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Content-Card-AI-Rewriting-Modern-Medicine?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=520&hei=224&qlt=85&fit=constrain)"
+      },
+      {
+        "heading": "Rewriting the rules of modern medicine",
+        "content": "AI is quietly transforming how we practice medicine, from diagnosing rare conditions to improving the patient experience.\n[Learn more](https://news.microsoft.com/signal/articles/ai-rewriting-rules-of-modern-medicine/?icid=mscom_marcom_CPAI3a_AIModernMedicine)\n[Skip Items](https://www.microsoft.com/en-us/#end-of-carousel)\nShowing 1 of 2 items\n[Back to Next and Previous controls](https://www.microsoft.com/en-us/#)End of items\n![Two Minecraft characters run through a village at night](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-AI-Hour-Of-AI-The-First-Night1?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)"
+      },
+      {
+        "heading": "Unlock AI learning with Hour of AI",
+        "content": "Hour of AI: The First Night introduces learners of all ages to coding with a fun, immersive tutorial.\n[Learn more](https://education.minecraft.net/en-us/resources/hour-of-ai-the-first-night?icid=mscom_marcom_SAM1a_MinecraftHourofAI)\n![A Pacific marten peeks out from a tree in the woodland zoo park, set to benefit from AI-driven conservation efforts.](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Card-Horizontal-AI-Woodland-Park-Zoo-Marten?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)"
+      },
+      {
+        "heading": "Climbing into data",
+        "content": "Pacific martens love climbing trees. They could soon get a boost from the Microsoft AI for Good Lab to help transform their conservation.\n[Read the story](https://news.microsoft.com/source/features/ai/could-ai-help-save-one-of-the-pacific-northwests-most-vulnerable-animals/?icid=mscom_marcom_SAM2a_AIWoodlandParkZoo)Play/Pause"
+      },
+      {
+        "heading": "Follow Microsoft",
+        "content": "[![Facebook](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-facebook-logo?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)](https://www.facebook.com/Microsoft)\n[![X](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/mcaps-X-black?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)](https://x.com/microsoft)\n[![Linkedin](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/linkedin-2?resMode=sharp2&op_usm=1.5,0.65,15,0&qlt=85)](https://www.linkedin.com/company/microsoft)\nBack to Top\nNeed help?\nLet's chat\n![Need Help? Lets Chat](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/New-Avatar-Model-2025-61x12px)\n![Need Help? Lets Chat](https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/New-Avatar-Model-2025-61x12px)"
+      },
+      {
+        "heading": "Can we help you?",
+        "content": "Store Assistant is available 24x7.\nChat nowNo thanks"
+      }
+    ],
+    "key_points": [
+      "Up to $600 off select Surface Pro, 13-inch",
+      "Start Microsoft 365 Premium today for 50% off",
+      "Hi there. How can we help?",
+      "Save up to $600 on Surface Laptop, 13.8-inch",
+      "Save up to $600 on Surface Laptop, 15-inch",
+      "$10 off select Xbox controllers",
+      "Meet the computer you can talk to",
+      "Purchase select Xbox Series X, get a protection plan",
+      "For business",
+      "Up to $135 off select Surface Laptop for Business"
+    ],
+    "topics": [
+      "Up to $600 off select Surface Pro, 13-inch",
+      "Start Microsoft 365 Premium today for 50% off",
+      "Hi there. How can we help?",
+      "Save up to $600 on Surface Laptop, 13.8-inch",
+      "Save up to $600 on Surface Laptop, 15-inch",
+      "$10 off select Xbox controllers",
+      "Meet the computer you can talk to",
+      "Purchase select Xbox Series X, get a protection plan",
+      "For business",
+      "Get to know AI and Copilot",
+      "Unlock AI learning with Hour of AI",
+      "Climbing into data",
+      "Follow Microsoft"
+    ],
+    "services": [],
+    "industry": "",
+    "sub_industry": "",
+    "company_type": "",
+    "ownership_type": "",
+    "hq_region": "",
+    "founded_year": "",
+    "number_of_locations": "",
+    "confidence": 0.9
+  },
+  {
+    "entity_type": "unknown",
+    "company_name": "",
+    "website": "  https://www.salesforce",
+    "description": "Unexpected error: DNS resolution failed for hostname: www.salesforce. Please check if the domain is valid and accessible.",
+    "industry": "",
+    "sub_industry": "",
+    "company_type": "",
+    "ownership_type": "",
+    "hq_region": "",
+    "founded_year": "",
+    "number_of_locations": "",
+    "services": [],
+    "key_topics": [],
+    "confidence": 0.0
+  }
+]

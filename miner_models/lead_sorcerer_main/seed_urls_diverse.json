@@ -1,0 +1,219 @@
+{
+  "seed_urls_by_industry": {
+    "saas_software": [
+      "https://www.hubspot.com",
+      "https://www.zendesk.com",
+      "https://www.asana.com",
+      "https://www.monday.com",
+      "https://www.notion.so",
+      "https://www.airtable.com",
+      "https://www.intercom.com",
+      "https://www.mixpanel.com",
+      "https://www.amplitude.com",
+      "https://www.slack.com",
+      "https://www.atlassian.com",
+      "https://www.figma.com",
+      "https://www.canva.com",
+      "https://www.dropbox.com",
+      "https://www.box.com"
+    ],
+    "hr_tech": [
+      "https://www.gusto.com",
+      "https://www.lever.co",
+      "https://www.rippling.com",
+      "https://www.bamboohr.com",
+      "https://www.workday.com",
+      "https://www.zenefits.com",
+      "https://www.paycom.com",
+      "https://www.paylocity.com"
+    ],
+    "fintech": [
+      "https://www.stripe.com",
+      "https://www.plaid.com",
+      "https://www.brex.com",
+      "https://www.ramp.com",
+      "https://www.mercury.com",
+      "https://www.affirm.com",
+      "https://www.klarna.com",
+      "https://www.adyen.com"
+    ],
+    "healthcare_tech": [
+      "https://www.epic.com",
+      "https://www.cerner.com",
+      "https://www.athenahealth.com",
+      "https://www.doximity.com",
+      "https://www.teladoc.com",
+      "https://www.healthgrades.com",
+      "https://www.zocdoc.com",
+      "https://www.healthcatalyst.com"
+    ],
+    "manufacturing": [
+      "https://www.autodesk.com",
+      "https://www.ptc.com",
+      "https://www.siemens.com",
+      "https://www.ge.com",
+      "https://www.rockwellautomation.com",
+      "https://www.ansys.com",
+      "https://www.dassault.com",
+      "https://www.3ds.com"
+    ],
+    "logistics_supply_chain": [
+      "https://www.flexport.com",
+      "https://www.project44.com",
+      "https://www.shipbob.com",
+      "https://www.freightos.com",
+      "https://www.convoy.com",
+      "https://www.transfix.io",
+      "https://www.uberfreight.com",
+      "https://www.coyote.com"
+    ],
+    "energy_cleantech": [
+      "https://www.tesla.com",
+      "https://www.solarcity.com",
+      "https://www.enphase.com",
+      "https://www.sunnova.com",
+      "https://www.vivint.com",
+      "https://www.sunnova.com",
+      "https://www.firstsolar.com",
+      "https://www.vestas.com"
+    ],
+    "construction_real_estate": [
+      "https://www.procore.com",
+      "https://www.autodesk.com/construction-cloud",
+      "https://www.buildertrend.com",
+      "https://www.co construct.com",
+      "https://www.redfin.com",
+      "https://www.opendoor.com",
+      "https://www.compass.com",
+      "https://www.realtor.com"
+    ],
+    "education_edtech": [
+      "https://www.coursera.org",
+      "https://www.udemy.com",
+      "https://www.pluralsight.com",
+      "https://www.khanacademy.org",
+      "https://www.chegg.com",
+      "https://www.blackboard.com",
+      "https://www.canvas.net",
+      "https://www.d2l.com"
+    ],
+    "retail_ecommerce": [
+      "https://www.shopify.com",
+      "https://www.bigcommerce.com",
+      "https://www.woocommerce.com",
+      "https://www.magento.com",
+      "https://www.squarespace.com",
+      "https://www.wix.com",
+      "https://www.weebly.com",
+      "https://www.volusion.com"
+    ],
+    "cybersecurity": [
+      "https://www.crowdstrike.com",
+      "https://www.paloaltonetworks.com",
+      "https://www.fortinet.com",
+      "https://www.checkpoint.com",
+      "https://www.splunk.com",
+      "https://www.qualys.com",
+      "https://www.rapid7.com",
+      "https://www.tenable.com"
+    ],
+    "marketing_advertising": [
+      "https://www.mailchimp.com",
+      "https://www.sendgrid.com",
+      "https://www.marketo.com",
+      "https://www.hubspot.com/marketing",
+      "https://www.salesforce.com/marketing-cloud",
+      "https://www.adobe.com/marketing-cloud",
+      "https://www.oracle.com/marketing-cloud",
+      "https://www.act-on.com"
+    ],
+    "legal_tech": [
+      "https://www.clio.com",
+      "https://www.lexisnexis.com",
+      "https://www.westlaw.com",
+      "https://www.legalzoom.com",
+      "https://www.rocketlawyer.com",
+      "https://www.docusign.com",
+      "https://www.everlaw.com",
+      "https://www.relativity.com"
+    ],
+    "accounting_finance": [
+      "https://www.intuit.com",
+      "https://www.xero.com",
+      "https://www.quickbooks.com",
+      "https://www.freshbooks.com",
+      "https://www.wave.com",
+      "https://www.sage.com",
+      "https://www.net suite.com",
+      "https://www.oracle.com/financials"
+    ],
+    "biotech_pharma": [
+      "https://www.moderna.com",
+      "https://www.biontech.com",
+      "https://www.regeneron.com",
+      "https://www.gilead.com",
+      "https://www.amgen.com",
+      "https://www.biogen.com",
+      "https://www.vertexpharma.com",
+      "https://www.illumina.com"
+    ],
+    "enterprise_software": [
+      "https://www.microsoft.com",
+      "https://www.salesforce.com",
+      "https://www.oracle.com",
+      "https://www.sap.com",
+      "https://www.ibm.com",
+      "https://www.adobe.com",
+      "https://www.service now.com",
+      "https://www.workday.com"
+    ],
+    "media_entertainment": [
+      "https://www.netflix.com",
+      "https://www.spotify.com",
+      "https://www.vimeo.com",
+      "https://www.twitch.tv",
+      "https://www.pandora.com",
+      "https://www.soundcloud.com",
+      "https://www.bandcamp.com",
+      "https://www.anchor.fm"
+    ],
+    "telecommunications": [
+      "https://www.twilio.com",
+      "https://www.vonage.com",
+      "https://www.ringcentral.com",
+      "https://www.8x8.com",
+      "https://www.five9.com",
+      "https://www.genesys.com",
+      "https://www.nice.com",
+      "https://www.verint.com"
+    ],
+    "food_restaurant_tech": [
+      "https://www.opentable.com",
+      "https://www.grubhub.com",
+      "https://www.doordash.com",
+      "https://www.ubereats.com",
+      "https://www.toasttab.com",
+      "https://www.squareup.com/restaurants",
+      "https://www.resy.com",
+      "https://www.chownow.com"
+    ],
+    "travel_hospitality": [
+      "https://www.airbnb.com",
+      "https://www.booking.com",
+      "https://www.expedia.com",
+      "https://www.tripadvisor.com",
+      "https://www.hotels.com",
+      "https://www.kayak.com",
+      "https://www.priceline.com",
+      "https://www.orbitz.com"
+    ]
+  },
+  "notes": {
+    "total_companies": "120+ companies across 20 industries",
+    "diversity": "Covers SaaS, Healthcare, Manufacturing, Finance, Retail, etc.",
+    "company_sizes": "Mix of startups, mid-market, and enterprise",
+    "geography": "Primarily US-based with some international",
+    "usage": "Use industry rotation to select diverse subsets per request"
+  }
+}
+

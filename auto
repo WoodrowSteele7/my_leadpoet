@@ -1,0 +1,12 @@
+expect <<EOF
+spawn btcli subnets register \
+  --netuid 71 \
+  --network finney \
+  --wallet.name toffee \
+  --wallet.hotkey toffee_hotkey
+expect "Do you want to continue?"
+send "y\r"
+expect "Enter your password:"
+send "rkwjddml godqhr\r"
+expect eof
+EOF

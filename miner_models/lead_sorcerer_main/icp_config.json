@@ -1,0 +1,181 @@
+{
+  "name": "Validator-Safe Regional Logistics Executives (Production)",
+  "icp_text": "Private, non-famous US-based regional logistics, warehousing, freight forwarding, and 3PL companies (60\u2013300 employees) with leadership or management pages that display executive names, titles, and real direct email addresses on the same page.",
+  "bypass_domain_discovery": false,
+  "queries": [
+    "regional logistics company leadership",
+    "freight forwarding executive team",
+    "3PL warehouse management executives",
+    "distribution center directors"
+  ],
+  "specific_urls": [
+    "https://www.saia.com/about-saia/leadership",
+    "https://www.estes-express.com/about/leadership",
+    "https://www.unfi.com/leadership",
+    "https://www.forward-air.com/about/leadership",
+    "https://www.roadway.com/about/leadership",
+    "https://www.jb-hunt.com/careers/company-culture",
+    "https://www.schneider.com/en/leadership",
+    "https://www.xpologistics.com/about/leadership",
+    "https://www.universaltruckload.com/company/leadership",
+    "https://www.transplace.com/about/leadership",
+    "https://www.marten.com/company/leadership"
+  ],
+  "required_fields": {
+    "company": [
+      "name",
+      "industry"
+    ],
+    "contact": [
+      "full_name",
+      "job_title",
+      "email"
+    ]
+  },
+  "threshold": 0.72,
+  "filtering_strict": true,
+  "mode": "fast",
+  "caps": {
+    "run_usd_max": 0.5,
+    "max_domains_per_run": 5,
+    "max_crawl_per_run": 5,
+    "max_enrich_per_run": 5
+  },
+  "role_priority": {
+    "ceo": 1,
+    "president": 1,
+    "managing director": 1,
+    "operations director": 2,
+    "general manager": 2,
+    "default": 99
+  },
+  "allowed_page_types": [
+    "leadership",
+    "management",
+    "about/leadership",
+    "about/team"
+  ],
+  "rejected_page_types": [
+    "contact",
+    "sales",
+    "careers",
+    "blog",
+    "press",
+    "news"
+  ],
+  "required_industries": [
+    "logistics",
+    "freight",
+    "warehousing",
+    "3pl",
+    "distribution",
+    "supply chain",
+    "transportation"
+  ],
+  "minimum_employee_count": 60,
+  "maximum_employee_count": 300,
+  "exclusion_criteria": {
+    "excluded_companies": [
+      "DHL",
+      "UPS",
+      "FedEx",
+      "Amazon",
+      "Maersk",
+      "C.H. Robinson",
+      "XPO"
+    ],
+    "excluded_keywords": [
+      "global",
+      "worldwide",
+      "enterprise",
+      "fortune"
+    ]
+  },
+  "targeting": {
+    "company_sizes": [
+      "small",
+      "mid-market"
+    ],
+    "ownership_models": [
+      "private"
+    ],
+    "geographic_focus": [
+      "United States"
+    ]
+  },
+  "intent_config": {
+    "purpose": "b2b_logistics_outreach",
+    "target_action": "direct_executive_email",
+    "intent_signals": {
+      "high_intent": [
+        "leadership",
+        "management",
+        "email"
+      ],
+      "low_intent": [
+        "contact",
+        "sales"
+      ]
+    },
+    "scoring_rules": {
+      "base_score": 0.65,
+      "leadership_bonus": 0.25
+    }
+  },
+  "validation_config": {
+    "industry_keywords": [
+      "logistics",
+      "freight",
+      "3pl",
+      "transportation",
+      "supply chain",
+      "warehouse",
+      "distribution"
+    ],
+    "company_name_keywords": [
+      "logistics",
+      "freight",
+      "transport",
+      "warehouse",
+      "3pl",
+      "distribution",
+      "supply"
+    ],
+    "min_evidence_length": 50,
+    "evidence_extraction_hints": [
+      "leadership",
+      "management",
+      "executive",
+      "director",
+      "officer",
+      "president",
+      "ceo"
+    ]
+  },
+  "refresh_policy": {
+    "force_refresh_on_missing_artifact": true,
+    "crawl_ttl_days": 14,
+    "revisit_after_days": 90,
+    "failure_revisit_days": 1,
+    "enable_last_good_artifact_reuse": true
+  },
+  "exports": {
+    "enabled": true,
+    "formats": [
+      "jsonl",
+      "csv"
+    ]
+  },
+  "url_pool_rotation": {
+    "enabled": true,
+    "description": "Dynamic epoch-based URL pool rotation to avoid validator repetition penalties. 3 rotating pools with automatic shuffling per epoch.",
+    "rotation_schedule": "epoch % 3 pool_count \u2192 POOL_A/B/C with deterministic shuffle",
+    "pools_count": 3,
+    "urls_per_epoch": 5,
+    "references": {
+      "pool_a": "Regional carriers (midwest focus)",
+      "pool_b": "Echo, Unisco, Pegasus, etc.",
+      "pool_c": "ITS4, Pacific, Wagner, Redwood, etc."
+    }
+  }
+}
